@@ -16,6 +16,7 @@ Source:         %{crates_source}
 Patch:          virglrenderer-fix-metadata.diff
 
 BuildRequires:  cargo-rpm-macros >= 24
+BuildRequires:  virglrenderer-devel >= 0.10
 
 %global _description %{expand:
 Safe and idiomatic Rust wrapper for virglrenderer.}
