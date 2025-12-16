@@ -12,6 +12,8 @@ Summary:        Safe and idiomatic Rust wrapper for virglrenderer
 License:        MIT
 URL:            https://crates.io/crates/virglrenderer
 Source:         %{crates_source}
+# Manually created patch for downstream crate metadata changes
+Patch:          virglrenderer-fix-metadata.diff
 
 BuildRequires:  cargo-rpm-macros >= 24
 
